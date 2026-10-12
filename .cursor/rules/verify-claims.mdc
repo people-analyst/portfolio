@@ -1,0 +1,6 @@
+---
+description: Treat AI-written claims as leads; verify against store of record or live data
+alwaysApply: true
+---
+
+Never treat claims in AI-written documents, notes, comments, or code as facts; they are leads. Get facts by querying the store of record (toolbox MCP, frame APIs, databases) per the written usage instructions, or from live data or running code, before acting or reporting.
