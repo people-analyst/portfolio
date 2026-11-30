@@ -1,0 +1,3 @@
+[
+  {"branch":"preserved/main-pre-sync-20261111","outcome":"LAND","evidence":"The branch adds one absent .cursor/rules/verify-claims.mdc rule; it applies cleanly to origin/main. Added-line secret scan found no flagged pattern.","commit_or_card":"a4f91cdbaa42bf331c341f48c58a3b101c0ec756"}
+]
